@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T11:49:17+00:00",
+ "updated": "2026-12-10T14:42:20+00:00",
  "handicap": 26.8,
  "handicap_history": [
   {
@@ -13,6 +13,13 @@
  ],
  "clubs": [
   {
+   "name": "Driver",
+   "type": 1,
+   "avg_m": 245,
+   "max_m": 345,
+   "shots": 22
+  },
+  {
    "name": "Híbrido 3",
    "type": 6,
    "avg_m": 219,
@@ -20,25 +27,18 @@
    "shots": 1
   },
   {
-   "name": "Driver",
-   "type": 1,
-   "avg_m": 206,
-   "max_m": 292,
-   "shots": 17
-  },
-  {
    "name": "Hierro 6",
    "type": 14,
    "avg_m": 188,
    "max_m": 331,
-   "shots": 76
+   "shots": 77
   },
   {
    "name": "Madera 5",
    "type": 3,
    "avg_m": 176,
    "max_m": 196,
-   "shots": 16
+   "shots": 17
   },
   {
    "name": "Híbrido 4",
@@ -50,16 +50,16 @@
   {
    "name": "Hierro 7",
    "type": 15,
-   "avg_m": 162,
+   "avg_m": 160,
    "max_m": 174,
-   "shots": 7
+   "shots": 8
   },
   {
    "name": "Hierro 8",
    "type": 16,
    "avg_m": 152,
    "max_m": 273,
-   "shots": 26
+   "shots": 27
   },
   {
    "name": "Hierro 9",
@@ -73,7 +73,7 @@
    "type": 18,
    "avg_m": 140,
    "max_m": 223,
-   "shots": 15
+   "shots": 16
   },
   {
    "name": "Madera 3",
@@ -83,13 +83,6 @@
    "shots": 3
   },
   {
-   "name": "GW",
-   "type": 19,
-   "avg_m": 126,
-   "max_m": 168,
-   "shots": 14
-  },
-  {
    "name": "Hierro 5",
    "type": 13,
    "avg_m": 123,
@@ -97,11 +90,18 @@
    "shots": 6
   },
   {
+   "name": "GW",
+   "type": 19,
+   "avg_m": 123,
+   "max_m": 168,
+   "shots": 17
+  },
+  {
    "name": "LW",
    "type": 21,
    "avg_m": 91,
    "max_m": 158,
-   "shots": 29
+   "shots": 30
   }
  ],
  "rounds": [
@@ -1342,6 +1342,97 @@
      "par": 4,
      "strokes": 5,
      "putts": 2,
+     "fairway": "LEFT",
+     "penalties": 0
+    }
+   ]
+  },
+  {
+   "id": 394245683,
+   "date": "2026-12-07",
+   "time": "13:03",
+   "course": "Alta Gracia Golf Club",
+   "holes_played": 9,
+   "strokes": 58,
+   "par": 36,
+   "putts": 19,
+   "fairways_hit": 3,
+   "fairways_left": 4,
+   "fairways_right": 0,
+   "fairways_total": 7,
+   "gir": 0,
+   "gir_total": 9,
+   "penalties": 0,
+   "holes": [
+    {
+     "n": 1,
+     "par": 4,
+     "strokes": 7,
+     "putts": 3,
+     "fairway": "HIT",
+     "penalties": 0
+    },
+    {
+     "n": 2,
+     "par": 4,
+     "strokes": 11,
+     "putts": 3,
+     "fairway": "LEFT",
+     "penalties": 0
+    },
+    {
+     "n": 3,
+     "par": 3,
+     "strokes": 4,
+     "putts": 2,
+     "fairway": null,
+     "penalties": 0
+    },
+    {
+     "n": 4,
+     "par": 4,
+     "strokes": 6,
+     "putts": 2,
+     "fairway": "LEFT",
+     "penalties": 0
+    },
+    {
+     "n": 5,
+     "par": 4,
+     "strokes": 5,
+     "putts": 1,
+     "fairway": "LEFT",
+     "penalties": 0
+    },
+    {
+     "n": 6,
+     "par": 5,
+     "strokes": 5,
+     "putts": 1,
+     "fairway": "HIT",
+     "penalties": 0
+    },
+    {
+     "n": 7,
+     "par": 3,
+     "strokes": 5,
+     "putts": 2,
+     "fairway": null,
+     "penalties": 0
+    },
+    {
+     "n": 8,
+     "par": 4,
+     "strokes": 8,
+     "putts": 2,
+     "fairway": "HIT",
+     "penalties": 0
+    },
+    {
+     "n": 9,
+     "par": 5,
+     "strokes": 7,
+     "putts": 3,
      "fairway": "LEFT",
      "penalties": 0
     }
